@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Evil 的像素小房间</title><link rel="stylesheet" href="room.css"><script defer src="room.js"></script></head>
+<body><main>
+<header><div><span class="tag">ANDREW'S PRIVATE ARCADE / 01</span><h1>Evil 的像素小房间</h1></div><div class="version">ROOM <b>01</b><br>BUILD 0.2</div></header>
+<section class="shell" aria-label="像素房间">
+ <div class="bar"><span><i></i> 小房间在线</span><span id="mode">读取配置…</span></div>
+ <div class="stage" id="stage" data-state="idle"><div class="window" aria-hidden="true"><span>✦</span><span>◒</span><span>✧</span></div><div class="lamp" aria-hidden="true"></div><div class="floor"></div><div class="rug"></div>
+ <span id="state" role="status">在等你</span>
+ <button id="avatar" aria-label="试听 Evil 声线"><img id="sprite" alt="像素 Evil" width="260" height="282" src="sprites/idle-0.png"></button>
+ </div>
+ <section class="caption" aria-label="字幕"><span>EVIL / 字幕</span><p id="caption" aria-live="polite">先给我换个像样的声音，再来聊天！</p><p id="heard"></p></section>
+ <div class="buttons"><button id="demo">✦ 试听神经语音</button><button id="record" disabled>◎ 开始录音</button><button id="stop" hidden>停止播放</button><button id="replay" hidden>重播</button></div>
+ <p id="notice" class="notice">默认不会使用 Windows 机械朗读。录音在本地识别，只有你发送的文字发给指定思考模型。</p>
+ <form id="form"><label for="input">说点什么（录音识别后可修改再发送）</label><div><input id="input" maxlength="1000" placeholder="Evil，你今天感觉怎么样？" autocomplete="off"><button id="submit" disabled>发送</button></div></form>
+ <audio id="audio" preload="none"></audio>
+ <div class="buttons"><button id="clear">清空本轮记忆</button></div>
+</section><footer>PIXEL EVIL <span>✦</span> 可换大模型 / 本地语音 / 不读取 ChatGPT Dot 记忆</footer>
+</main></body></html>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Evil 的像素小房间</title><link rel="stylesheet" href="room.css"><script defer src="room.js"></script></head>
+<body><main>
+<header><div><span class="tag">ANDREW'S PRIVATE ARCADE / 01</span><h1>Evil 的像素小房间</h1></div><div class="version">ROOM <b>01</b><br>BUILD 0.1</div></header>
+<section class="shell" aria-label="像素房间">
+ <div class="bar"><span><i></i> 小房间在线</span><span id="mode">本机演示</span></div>
+ <div class="stage" id="stage" data-state="idle"><div class="window" aria-hidden="true"><span>✦</span><span>◒</span><span>✧</span></div><div class="lamp" aria-hidden="true"></div><div class="floor"></div><div class="rug"></div>
+ <span id="state" role="status">在等你</span>
+ <button id="avatar" aria-label="让 Evil 打个招呼"><img id="sprite" alt="像素 Evil" width="260" height="282" src="sprites/idle-0.png"></button>
+ </div>
+ <section class="caption" aria-label="字幕"><span>EVIL / 字幕</span><p id="caption" aria-live="polite">来都来了。点我一下，听听我会说什么。</p><p id="heard"></p></section>
+ <div class="buttons"><button id="demo">✦ 听我开口</button><button id="live" disabled>◎ 开启实时语音</button><button id="mute" hidden>静音</button><button id="stop" hidden>结束通话</button></div>
+ <p id="notice" class="notice">演示是预设台词，不开麦克风。实时模式需自行配置 OpenAI API。</p>
+ <form id="form" hidden><label for="input">通话中也能打字</label><div><input id="input" maxlength="800" placeholder="说点什么吧…" autocomplete="off"><button>发送</button></div></form>
+</section>
+<footer>PIXEL EVIL <span>✦</span> 独立原型，不读取 ChatGPT Dot 记忆</footer>
+</main><audio id="audio" autoplay></audio></body></html>
