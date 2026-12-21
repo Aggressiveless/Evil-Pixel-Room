@@ -1,0 +1,12 @@
+{
+  "llmBaseUrl": "https://api.deepseek.com",
+  "llmModel": "deepseek-flash",
+  "llmApiStyle": "deepseek",
+  "voiceBackend": "qwen",
+  "voiceUrl": "",
+  "asrUrl": "",
+  "sovitsRefAudio": "",
+  "sovitsRefText": "",
+  "sovitsRefLang": "zh",
+  "sovitsTextLang": "auto"
+}

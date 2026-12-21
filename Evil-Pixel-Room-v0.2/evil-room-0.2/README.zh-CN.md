@@ -13,7 +13,7 @@
 在本项目目录的 PowerShell 输入（云端文本 API 才需要 Key）：
 
 ```powershell
-$env:EVIL_LLM_API_KEY = [System.Net.NetworkCredential]::new('', (Read-Host 'Your LLM API Key' -AsSecureString)).Password
+$env:EVIL_LLM_API_KEY = [System.Net.NetworkCredential]::new('', (Read-Host 'API Key' -AsSecureString)).Password
 node .\server.mjs
 ```
 
